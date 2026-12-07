@@ -29,7 +29,7 @@ errorProneAnnotations = "2.51.0"
 haze = "2.1.0"
 taglib = "1.0.6"
 aboutLibraries = "15.3.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 composeRules = "0.6.8"
 
 [libraries]
